@@ -1,0 +1,95 @@
+.booking__h1 {
+    font-size: 57px;
+    text-align: center;
+    margin: 100px 0 40px;
+}
+
+.booking__wrapper {
+    background-color: #4c3037;
+    max-width: 885px;
+    border-radius: 20px;
+    box-shadow: #121619 1px 5px 50px 10px;
+    margin: auto;
+    padding: 40px 0 40px;
+}
+
+.booking__wrapper section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 472px;
+    height: 59px;
+    margin: 30px auto;
+    padding: 0 20px;
+    background-color: #af8985;
+    border-radius: 20px;
+    box-shadow: #af8985 0px 0px 10px 2px;
+}
+
+.date__h3,
+.time__h3 {
+    font-size: 20px;
+}
+
+.number_people__h3,
+.choose_mysterie__h3 {
+    font-size: 18px;
+    max-width: 75px;
+    text-align: center;
+}
+
+.date__input,
+.time__input {
+    width: 361px;
+    height: 32px;
+    padding-left: 15px;
+}
+
+.number_people__input,
+.choose_mysterie__input {
+    width: 323px;
+    height: 32px;
+    padding-left: 15px;
+}
+
+.booking__btn {
+    margin-left: 205px;
+}
+
+@media(max-width: 500px) {
+    .booking__h1 {
+        font-size: 42px;
+        margin-top: 70px;
+    }
+
+    .booking__wrapper {
+        max-width: 350px;
+        padding: 20px;
+    }
+
+    .date__h3,
+    .time__h3 {
+        font-size: 18px;
+    }
+
+    .number_people__h3,
+    .choose_mysterie__h3 {
+        font-size: 16px;
+    }
+
+    .date__input,
+    .time__input {
+        width: 210px;
+        padding-left: 8px;
+    }
+
+    .number_people__input,
+    .choose_mysterie__input {
+        width: 180px;
+        padding-left: 8px;
+    }
+
+    .booking__btn {
+        margin: auto;
+    }
+}

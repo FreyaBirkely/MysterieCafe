@@ -1,0 +1,215 @@
+.body__wrapper {
+    max-width: 1245px;
+    background-color: #4d3837;
+    box-shadow: #4d3837 0px 0px 30px 15px;
+    margin: auto;
+}
+
+/* Header Start */
+.header {
+    max-width: 1185px;
+    max-height: 80px;
+    background-color: #af8985;
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 3px solid #4d3837;
+
+    margin-bottom: 50px;
+    position: sticky;
+    top: 3%;
+    z-index: 1000;
+}
+
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    margin: 0 40px;
+}
+
+.header__logo {
+    width: 78px;
+    height: auto;
+}
+
+.header__logo:hover {
+    scale: 105%;
+    transition: 0.3s;
+}
+
+.header__ul {
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__ul a {
+    color: #11172d;
+    font-size: 18px;
+}
+
+.header__list__item:hover {
+    border-bottom: 4px solid #7b8aa3;
+}
+
+
+.header__toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 32px;
+}
+
+/* Header End */
+
+/* Footer Start */
+
+.footer {
+    max-width: 1213px;
+    height: 190px;
+    background-color: #af8985;
+    margin: auto;
+    border-radius: 20px;
+    margin-top: 120px;
+}
+
+.footer__top__wrapper {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer__logo {
+    width: 99px;
+    height: auto;
+}
+
+.footer__logo:hover {
+    scale: 105%;
+    transition: 0.3s;
+}
+
+.footer__nav {
+    margin: auto;
+}
+
+.footer__ul {
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.footer__ul a {
+    color: #11172d;
+    font-size: 18px;
+}
+
+.footer__list__item:hover {
+    border-bottom: 4px solid #7b8aa3;
+}
+
+.footer__hr {
+    max-width: 1100px;
+    margin: auto;
+    border: 1px solid #11172d;
+}
+
+.footer__bottom__wrapper {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.footer__kontakt__info {
+    font-size: 16px;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 20px;
+}
+
+.footer__social__logo:hover {
+    scale: 110%;
+    transition: 0.3s;
+}
+
+/* Footer End */
+
+
+/* Telefon Start */
+@media (max-width: 500px) {
+    .body__wrapper {
+        max-width: 400px;
+        box-shadow: none;
+    }
+
+    .header {
+        max-width: 380px;
+    }
+
+    .header__wrapper {
+        margin: 0 20px;
+    }
+
+    .header__toggle {
+        display: block;
+    }
+
+    .header__ul {
+        display: none;
+        position: absolute;
+        right: 30%;
+        flex-direction: column;
+        background-color: rgba(175, 137, 133, 70%);
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+        max-width: 6em;
+        font-size: 20px;
+        justify-content: center;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    .header__ul--open {
+        display: flex;
+    }
+
+    .footer {
+        max-width: 370px;
+    }
+
+    .footer__top__wrapper {
+        max-width: 360px;
+    }
+
+    .footer__ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7px;
+        width: auto;
+    }
+
+    .footer__hr {
+        max-width: 350px;
+        margin-top: 10px;
+    }
+
+    .footer__bottom__wrapper {
+        max-width: 360px;
+        margin-top: 20px;
+    }
+
+    .footer__kontakt__info {
+        margin-left: 10px;
+    }
+}

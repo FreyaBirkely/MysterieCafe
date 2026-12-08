@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0 auto;
+    scroll-behavior: smooth;
+    max-width: 1440px;
+    background-color: #121619;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-family: "Changa One", sans-serif;
+    color: inherit;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: "Changa One", sans-serif;
+}
+
+.btn {
+    background-color: #7b8aa3;
+    font-size: 21px;
+    color: #11172d;
+    border-radius: 30px;
+    padding: 14px 28px;
+}
+
+.btn:hover {
+    background-color: #758199;
+    scale: 105%;
+    transition: 0.3s;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+input,
+details {
+    color: #11172d;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+summary {
+    font-family: "Changa One", sans-serif;
+    font-weight: normal;
+}
+
+p {
+    font-family: "Patrick Hand", cursive;
+}
+
+@media(max-width: 500px) {
+    .btn {
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+}

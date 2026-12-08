@@ -1,0 +1,189 @@
+.kontakt__h1 {
+    font-size: 57px;
+    text-align: center;
+    margin: 100px 0 40px;
+}
+
+.form__wrapper {
+    background-color: #4c3037;
+    border-radius: 20px;
+    box-shadow: #121619 1px 5px 50px 10px;
+    max-width: 885px;
+    margin: auto;
+}
+
+.form {
+    max-width: 600px;
+    margin: auto;
+    padding: 50px 0 70px;
+}
+
+.field,
+.field__btn {
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.field__btn {
+    max-width: 110px;
+    margin: 30px auto 70px;
+}
+
+.form__label {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.form__input {
+    max-width: 600px;
+    height: 70px;
+    border-radius: 20px;
+    background-color: #af8985;
+    border: none;
+}
+
+.form__textarea {
+    background-color: #af8985;
+    border-radius: 20px;
+    max-width: 600px;
+    height: 150px;
+    padding-top: 20px;
+}
+
+::placeholder {
+    background-color: #af8985;
+}
+
+.placeholder {
+    font-size: 16px;
+    padding-left: 15px;
+
+}
+
+.form__input--red__border {
+    border: 3px solid red;
+}
+
+.error__msg {
+    color: red;
+    font-size: 30px;
+    margin-top: 50px;
+    text-align: center;
+    font-family: "Patrick Hand", cursive;
+}
+
+
+.msg_sendt {
+    text-align: center;
+    margin: 200px 0;
+}
+
+.msg_sendt__h1 {
+    font-size: 47px;
+    margin: 60px 0 30px;
+}
+
+.msg_sendt__btn {
+    font-size: 25px;
+}
+
+.faq__h2 {
+    font-size: 52px;
+    text-align: center;
+    margin: 60px 0 40px;
+}
+
+.faq__wrapper {
+    background-color: #4c3037;
+    border-radius: 20px;
+    box-shadow: #121619 1px 5px 50px 10px;
+    max-width: 934px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.faq__detail {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px 30px;
+    background-color: #af8985;
+    border-radius: 20px;
+    box-shadow: #af8985 0px 0px 10px 2px;
+}
+
+.faq__detail:hover {
+    scale: 103%;
+    transition: 0.3s;
+}
+
+.faq__summary {
+    font-size: 30px;
+    list-style: none;
+    position: relative;
+}
+
+.faq__summary::after {
+    content: url(../img/plus.png);
+    position: absolute;
+    right: 0.5rem;
+}
+
+.faq__detail[open] .faq__summary::after {
+    content: url(../img/minus.png);
+}
+
+.faq__p {
+    font-size: 16px;
+    padding-top: 20px;
+}
+
+@media(max-width: 500px) {
+    .kontakt__h1 {
+        font-size: 42px;
+        margin-top: 70px;
+    }
+
+    .form__wrapper {
+        max-width: 350px;
+    }
+
+    .form {
+        max-width: 300px;
+        padding: 20px 0 50px;
+    }
+
+    .form__input,
+    .form__textarea {
+        max-width: 300px;
+    }
+
+    .error__msg {
+        font-size: 25px;
+    }
+
+    .faq__h2 {
+        font-size: 35px;
+    }
+
+    .faq__wrapper {
+        max-width: 350px;
+        padding: 20px 0;
+    }
+
+    .faq__detail {
+        max-width: 300px;
+    }
+
+    .faq__detail:hover {
+        scale: none;
+    }
+
+    .faq__summary {
+        font-size: 25px;
+    }
+
+    .faq__summary::after {
+        right: 0;
+    }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MysterieCafe - Booking</title>
+
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/booking.css">
+    <script src="/js/main.js" defer></script>
+</head>
+
+<body>
+    <div class="body__wrapper">
+        <header class="header">
+            <div class="header__wrapper">
+                <a href="index.html"><img src="/img/logo.png" alt="MysterieCafe Logo" class="header__logo"></a>
+                <nav class="header__nav">
+                    <button class="header__toggle" type="button" aria-label="Ådn eller luk navigationen"
+                        aria-expanded="false">☰</button>
+                    <ul class="header__ul">
+                        <li class="header__list__item"><a href="/pages/index.html">Hjem</a></li>
+                        <li class="header__list__item"><a href="/pages/mysterier.html">Mysterie<br>beskrivelser</a></li>
+                        <li class="header__list__item"><a href="/pages/booking.html">Booking</a></li>
+                        <li class="header__list__item"><a href="/pages/kontakt.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+                <img src="/img/booking-cart.png" alt="">
+            </div>
+        </header>
+
+        <main class="main">
+            <article class="booking">
+                <h1 class="booking__h1">Book dit mysterie</h1>
+                <div class="booking__wrapper">
+                    <section class="date">
+                        <h3 class="date__h3">Date</h3>
+                        <input class="date__input" type="date">
+                    </section>
+
+                    <section class="time">
+                        <h3 class="time__h3">Tid</h3>
+                        <select class="time__input">
+                            <option value=""></option>
+                            <option value="10">10:00</option>
+                            <option value="11">11:00</option>
+                            <option value="12">12:00</option>
+                            <option value="13">13:00</option>
+                            <option value="14">14:00</option>
+                            <option value="15">15:00</option>
+                            <option value="16">16:00</option>
+                            <option value="17">17:00</option>
+                            <option value="18">18:00</option>
+                        </select>
+                    </section>
+
+                    <section class="number_people">
+                        <h3 class="number_people__h3">Antal personer</h3>
+                        <input class="number_people__input" type="number">
+                    </section>
+
+                    <section class="choose_mysterie">
+                        <h3 class="choose_mysterie__h3">Vælg Mysterie</h3>
+                        <select class="choose_mysterie__input">
+                            <option value=""></option>
+                            <option value="testament">Det forsvundne testamente</option>
+                            <option value="manor">Hemmeligheden i herregården</option>
+                            <option value="ekspedition">Den sidste ekspedition</option>
+                            <option value="murder">Mordet uden vidner</option>
+                        </select>
+                    </section>
+
+                    <button class="booking__btn btn">Bestil</button>
+                </div>
+            </article>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__top__wrapper">
+                <a href="index.html"><img src="/img/logo.png" alt="MysterieCafe Logo" class="footer__logo"></a>
+                <nav class="footer__nav">
+                    <ul class="footer__ul">
+                        <li class="footer__list__item"><a href="/pages/index.html">Hjem</a></li>
+                        <li class="footer__list__item"><a href="/pages/mysterier.html">Mysterie<br>beskrivelser</a></li>
+                        <li class="footer__list__item"><a href="/pages/booking.html">Booking</a></li>
+                        <li class="footer__list__item"><a href="/pages/kontakt.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <hr class="footer__hr">
+
+            <div class="footer__bottom__wrapper">
+                <div class="footer__kontakt__info">
+                    <p class="footer__email">mystericafe@gmail.com</p>
+                    <p class="footer__number">+45 00 00 00</p>
+                </div>
+                <div class="footer__socials">
+                    <a href=""><img src="/img/facebook.png" alt="Facebook Logo" class="footer__social__logo"></a>
+                    <a href=""><img src="/img/instagram.png" alt="Instagrem Logo" class="footer__social__logo"></a>
+                    <a href=""><img src="/img/tiktok.png" alt="Tiktok Logo" class="footer__social__logo"></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

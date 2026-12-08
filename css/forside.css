@@ -1,0 +1,185 @@
+.hero {
+    max-width: 1185px;
+    height: 588px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    box-shadow: #121619 1px 7px 40px 2px;
+}
+
+.hero__fade {
+    width: 485px;
+    height: 380px;
+    position: absolute;
+    inset: -130px 0;
+    z-index: -1;
+
+    background: radial-gradient(ellipse,
+            rgba(0, 0, 0, 0.8) 40%,
+            rgba(0, 0, 0, 0.5) 70%,
+            rgba(0, 0, 0, 0) 120%);
+    filter: blur(20px);
+}
+
+.hero__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    left: 62%;
+    top: 64%;
+    z-index: 1;
+}
+
+.hero__h1 {
+    font-size: 57px;
+    color: #7b8aa3;
+    margin-bottom: 20px;
+}
+
+.hero__book__btn {
+    font-size: 30px;
+    padding: 15px 35px;
+}
+
+.about_os {
+    max-width: 877px;
+    margin: 80px auto;
+    padding: 30px 70px;
+    background-color: #af8985;
+    box-shadow: #121619 1px 5px 30px 1px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: end;
+}
+
+.about_os__h2 {
+    font-size: 47px;
+    margin-bottom: 10px;
+}
+
+.about_os__text {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.ratings {
+    max-width: 1185px;
+    margin: 80px auto;
+    padding: 60px 50px;
+    background-color: #4c3037;
+    border-radius: 20px;
+    display: flex;
+    gap: 40px;
+}
+
+.rating__info {
+    margin-top: 40px;
+}
+
+.star__rating,
+.card__star__rating {
+    display: flex;
+    gap: 10px;
+    font-size: 16px;
+}
+
+.rating__h3 {
+    font-size: 42px;
+    margin: 20px 0;
+    width: 326px;
+}
+
+.number__reviews {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.rating__card {
+    max-width: 348px;
+    padding: 30px 30px 15px 30px;
+    background-color: #af8985;
+    border-radius: 20px;
+    box-shadow: #af8985 0px 0px 15px 3px;
+}
+
+.rating__card:hover {
+    scale: 105%;
+    transition: 0.3s;
+}
+
+.card__text {
+    font-size: 16px;
+    margin: 15px 0 25px 0;
+}
+
+.card__name,
+.card__email {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.card__verifed {
+    font-size: 14px;
+    color: #3e445b;
+}
+
+@media(max-width: 500px) {
+    .hero {
+        max-width: 380px;
+        height: auto;
+    }
+
+    .hero__fade {
+        display: none;
+    }
+
+    .hero__overlay {
+        left: 0;
+        top: 0;
+        justify-content: center;
+    }
+
+    .hero__h1 {
+        font-size: 35px;
+    }
+
+    .hero__book__btn {
+        font-size: 25px;
+        padding: 10px 25px;
+    }
+
+    .about_os {
+        max-width: 350px;
+        display: block;
+        padding: 30px;
+    }
+
+    .about_os__h2 {
+        font-size: 40px;
+    }
+
+    .ratings {
+        max-width: 350px;
+        padding: 25px;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .rating__info {
+        margin-top: 0;
+    }
+
+    .rating__h3 {
+        font-size: 35px;
+    }
+
+    .rating__card {
+        box-shadow: #af8985 0px 0px 8px 2px;
+    }
+}

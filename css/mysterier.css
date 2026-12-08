@@ -1,0 +1,92 @@
+.mysteries__h1 {
+    font-size: 57px;
+    text-align: center;
+    margin: 100px 0 40px;
+}
+
+.card__wrapper {
+    display: grid;
+    grid-template-rows: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 70px;
+}
+
+.mysterie__card {
+    max-width: 1037px;
+    margin: auto;
+    padding: 60px 50px;
+    background-color: #4c3037;
+    border-radius: 20px;
+    box-shadow: #121619 1px 5px 50px 5px;
+    display: flex;
+    gap: 70px;
+}
+
+.mysterie__card:hover {
+    scale: 101%;
+    transition: 0.3s;
+}
+
+.mysterie__card__img {
+    max-width: 375px;
+    border-radius: 20px;
+}
+
+.mysterie__card__info {
+    max-width: 430px;
+    background-color: #af8985;
+    border-radius: 21px;
+    box-shadow: #af8985 0px 0px 15px 3px;
+    padding: 20px 40px;
+}
+
+.card__h2 {
+    font-size: 25px;
+}
+
+.card__difficulty {
+    text-align: center;
+    border-radius: 20px;
+    margin: 5px 0 10px 0;
+}
+
+.easy {
+    background-color: #174d36;
+    width: 40px;
+}
+
+.meddel {
+    background-color: #a66b18;
+    width: 60px;
+}
+
+.hard {
+    background-color: #8b252b;
+    width: 50px;
+}
+
+.card__text {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+@media(max-width: 500px) {
+    .mysteries__h1 {
+        font-size: 42px;
+        margin-top: 70px;
+    }
+
+    .mysterie__card {
+        max-width: 350px;
+        flex-direction: column;
+        padding: 30px;
+        gap: 30px;
+    }
+
+    .mysterie__card__info {
+        padding: 20px 25px;
+    }
+
+    .card__h2 {
+        font-size: 20px;
+    }
+}

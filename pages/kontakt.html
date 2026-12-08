@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MysterieCafe - Kontakt</title>
+
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/kontakt.css">
+    <script src="/js/main.js" defer></script>
+    <script src="/js/kontakt.js" defer></script>
+</head>
+
+<body>
+    <div class="body__wrapper">
+        <header class="header">
+            <div class="header__wrapper">
+                <a href="index.html"><img src="/img/logo.png" alt="MysterieCafe Logo" class="header__logo"></a>
+                <nav class="header__nav">
+                    <button class="header__toggle" type="button" aria-label="Ådn eller luk navigationen"
+                        aria-expanded="false">☰</button>
+                    <ul class="header__ul">
+                        <li class="header__list__item"><a href="/pages/index.html">Hjem</a></li>
+                        <li class="header__list__item"><a href="/pages/mysterier.html">Mysterie<br>beskrivelser</a></li>
+                        <li class="header__list__item"><a href="/pages/booking.html">Booking</a></li>
+                        <li class="header__list__item"><a href="/pages/kontakt.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+                <img src="/img/booking-cart.png" alt="">
+            </div>
+        </header>
+
+        <main class="main">
+            <article class="kontakt">
+                <h1 class="kontakt__h1">Kontakt os</h1>
+                <div class="form__wrapper">
+                    <form action="/pages/msg-sendt.html" method="post" id="form" class="form" novalidate>
+                        <fieldset class="field">
+                            <label for="name" class="form__label">Navn</label>
+                            <input type="text" name="name" id="name" class="form__input placeholder">
+
+                            <label for="number" class="form__label">Telefon</label>
+                            <input type="number" name="mobil" id="mobil" class="form__input placeholder">
+
+                            <label for="email" class="form__label">E-mail</label>
+                            <input type="email" name="email" id="email" class="form__input placeholder">
+
+                            <label for="msg" class="form__label">Besked</label>
+                            <textarea name="msg" id="msg" class="form__textarea placeholder"></textarea>
+                        </fieldset>
+                </div>
+                <div class="error__msg" id="errorMsg"></div>
+                <fieldset class="field__btn">
+                    <button class="send__btn btn">Send</button>
+                </fieldset>
+                </form>
+            </article>
+
+            <article class="faq">
+                <h2 class="faq__h2">Ofte stilte sprøgsmål</h2>
+                <div class="faq__wrapper">
+                    <details class="faq__detail">
+                        <summary class="faq__summary">Spørgsmål 1</summary>
+                        <div class="faq__content">
+                            <p class="faq__p">
+                                Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit
+                                quisque faucibus ex sapien vitae. Ex
+                                sapien vitae pellentesque sem placerat in id. Placerat in id cursus mi pretium tellus
+                                duis. Pretium tellus duis
+                                convallis tempus leo eu aenean.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq__detail">
+                        <summary class="faq__summary">Spørgsmål 2</summary>
+                        <div class="faq__content">
+                            <p class="faq__p">
+                                Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit
+                                quisque faucibus ex sapien vitae. Ex
+                                sapien vitae pellentesque sem placerat in id. Placerat in id cursus mi pretium tellus
+                                duis. Pretium tellus duis
+                                convallis tempus leo eu aenean.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq__detail">
+                        <summary class="faq__summary">Spørgsmål 3</summary>
+                        <div class="faq__content">
+                            <p class="faq__p">
+                                Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit
+                                quisque faucibus ex sapien vitae. Ex
+                                sapien vitae pellentesque sem placerat in id. Placerat in id cursus mi pretium tellus
+                                duis. Pretium tellus duis
+                                convallis tempus leo eu aenean.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq__detail">
+                        <summary class="faq__summary">Spørgsmål 4</summary>
+                        <div class="faq__content">
+                            <p class="faq__p">
+                                Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit
+                                quisque faucibus ex sapien vitae. Ex
+                                sapien vitae pellentesque sem placerat in id. Placerat in id cursus mi pretium tellus
+                                duis. Pretium tellus duis
+                                convallis tempus leo eu aenean.
+                            </p>
+                        </div>
+                    </details>
+                </div>
+            </article>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__top__wrapper">
+                <a href="index.html"><img src="/img/logo.png" alt="MysterieCafe Logo" class="footer__logo"></a>
+                <nav class="footer__nav">
+                    <ul class="footer__ul">
+                        <li class="footer__list__item"><a href="/pages/index.html">Hjem</a></li>
+                        <li class="footer__list__item"><a href="/pages/mysterier.html">Mysterie<br>beskrivelser</a></li>
+                        <li class="footer__list__item"><a href="/pages/booking.html">Booking</a></li>
+                        <li class="footer__list__item"><a href="/pages/kontakt.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <hr class="footer__hr">
+
+            <div class="footer__bottom__wrapper">
+                <div class="footer__kontakt__info">
+                    <p class="footer__email">mystericafe@gmail.com</p>
+                    <p class="footer__number">+45 00 00 00</p>
+                </div>
+                <div class="footer__socials">
+                    <a href=""><img src="/img/facebook.png" alt="Facebook Logo" class="footer__social__logo"></a>
+                    <a href=""><img src="/img/instagram.png" alt="Instagrem Logo" class="footer__social__logo"></a>
+                    <a href=""><img src="/img/tiktok.png" alt="Tiktok Logo" class="footer__social__logo"></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
