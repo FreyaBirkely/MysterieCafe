@@ -1,0 +1,40 @@
+.hero__slider {
+    position: absolute;
+    width: 1185px;
+    height: auto;
+    opacity: 0;
+    transition: opacity 500ms linear;
+}
+
+.hero__slider--visible {
+    opacity: 1;
+}
+
+.hero__img {
+    width: 100%;
+}
+
+
+.slider__dots {
+    z-index: 2;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding-block: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.slider__dot {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+.slider__dot--active {
+    background-color: white;
+}

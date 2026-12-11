@@ -144,7 +144,28 @@
 }
 
 /* Footer End */
+@media (max-width: 1300px) {
+    .body__wrapper {
+        max-width: 1024px;
+    }
 
+    .header {
+        max-width: 95%;
+    }
+
+    .footer {
+        max-width: 95%;
+    }
+
+    .footer__hr {
+        max-width: 95%;
+    }
+
+    .footer__top__wrapper,
+    .footer__bottom__wrapper {
+        max-width: 95%;
+    }
+}
 
 /* Telefon Start */
 @media (max-width: 500px) {
