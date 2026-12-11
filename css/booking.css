@@ -1,7 +1,11 @@
+.booking {
+    margin: 100px 0;
+}
+
 .booking__h1 {
     font-size: 57px;
     text-align: center;
-    margin: 100px 0 40px;
+    margin-bottom: 40px;
 }
 
 .booking__wrapper {
