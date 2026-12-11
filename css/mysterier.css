@@ -73,6 +73,12 @@
     margin-bottom: 16px;
 }
 
+@media (max-width: 1300px) {
+    .mysterie__card {
+        max-width: 90%;
+    }
+}
+
 @media(max-width: 500px) {
     .mysteries__h1 {
         font-size: 42px;

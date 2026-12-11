@@ -129,6 +129,16 @@
     color: #3e445b;
 }
 
+@media (max-width: 1300px) {
+    .hero {
+        max-width: 95%;
+    }
+
+    .ratings {
+        max-width: 95%;
+    }
+}
+
 @media(max-width: 500px) {
     .hero {
         max-width: 380px;
